@@ -65,4 +65,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: ${{ secrets.CLOUDFLARE_WORKER_NAME != '' && format('deploy --name {0}', secrets.CLOUDFLARE_WORKER_NAME) || 'deploy' }}
+          command: ${{ secrets.CLOUDFLARE_WORKER_NAME != '' && format('deploy -c wrangler.toml --name {0}', secrets.CLOUDFLARE_WORKER_NAME) || 'deploy -c wrangler.toml' }}
