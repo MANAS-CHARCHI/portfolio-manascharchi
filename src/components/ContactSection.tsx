@@ -120,7 +120,7 @@ export function ContactSection() {
               },
               {
                 label: 'Resume PDF',
-                handle: 'Original PDF',
+                handle: 'resume.manascharchi.com',
                 href: PROFILE.resumeUrl,
                 icon: FileText,
               },

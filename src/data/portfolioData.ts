@@ -58,7 +58,7 @@ export const PROFILE = {
   phone: '(+91) 8260501911',
   avatarSmallUrl: '/manas-avatar-sm.png',
   avatarUrl: '/manas-avatar.jpg',
-  resumeUrl: '/Manas_Charchi_Resume.pdf',
+  resumeUrl: 'https://resume.manascharchi.com/',
   githubUsername: 'MANAS-CHARCHI',
   leetcodeUsername: 'MANAS-CHARCHI',
   collegeUrl: 'https://www.soa.ac.in/iter',
