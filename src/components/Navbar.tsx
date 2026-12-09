@@ -59,9 +59,11 @@ export function Navbar() {
               className="flex items-center gap-2.5 rounded-xl px-1 py-0.5 text-left transition hover:opacity-90"
             >
               <img
-                src={PROFILE.avatarUrl}
+                src={PROFILE.avatarSmallUrl}
                 alt={PROFILE.name}
-                className="h-8 w-8 shrink-0 rounded-lg border object-cover object-top"
+                width={115}
+                height={141}
+                className="h-9 w-[30px] shrink-0 rounded-lg border object-cover object-[center_18%]"
                 style={{ borderColor: 'var(--accent)' }}
               />
               <div>
@@ -212,7 +214,9 @@ export function Navbar() {
                   <img
                     src={PROFILE.avatarUrl}
                     alt={PROFILE.name}
-                    className="h-32 w-32 rounded-xl object-cover object-top sm:h-36 sm:w-36"
+                    width={834}
+                    height={1024}
+                    className="h-40 w-[130px] rounded-xl object-cover object-[center_15%] sm:h-44 sm:w-[144px]"
                   />
                 </div>
 

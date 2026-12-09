@@ -56,6 +56,7 @@ export const PROFILE = {
   secondaryEmail: 'charchimanas2018@gmail.com',
   contactNumber: '8260501911',
   phone: '(+91) 8260501911',
+  avatarSmallUrl: '/manas-avatar-sm.png',
   avatarUrl: '/manas-avatar.jpg',
   resumeUrl: '/Manas_Charchi_Resume.pdf',
   githubUsername: 'MANAS-CHARCHI',
