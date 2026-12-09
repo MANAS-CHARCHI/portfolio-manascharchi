@@ -37,7 +37,7 @@ jobs:
         run: npm run build
 
   deploy:
-    name: Deploy to manascharchi.com
+    name: Deploy Dist to Cloudflare Worker
     needs: verify
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
