@@ -61,9 +61,9 @@ export function Navbar() {
               <img
                 src={PROFILE.avatarSmallUrl}
                 alt={PROFILE.name}
-                width={115}
-                height={141}
-                className="h-9 w-[30px] shrink-0 rounded-lg border object-cover object-[center_18%]"
+                width={160}
+                height={160}
+                className="h-9 w-9 shrink-0 rounded-xl border object-cover"
                 style={{ borderColor: 'var(--accent)' }}
               />
               <div>
