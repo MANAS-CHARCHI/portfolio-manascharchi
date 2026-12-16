@@ -13,17 +13,11 @@ import {
 } from 'lucide-react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { PROFILE } from '../data/portfolioData';
-import type { GitHubStats, LeetCodeStats } from '../hooks/useTelemetry';
 import { GitHubIcon, LinkedInIcon } from './Icons';
 import { Magnetic } from './physics/Magnetic';
 import { PhysicsCard } from './physics/PhysicsCard';
 
-interface HeroSectionProps {
-  leetcode: LeetCodeStats;
-  github: GitHubStats;
-}
-
-export function HeroSection({ leetcode, github }: HeroSectionProps) {
+export function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const [copied, setCopied] = useState(false);
 
@@ -92,7 +86,7 @@ export function HeroSection({ leetcode, github }: HeroSectionProps) {
 
       <div className="grid items-stretch gap-5 lg:grid-cols-12">
         {/* Left: Core identity + Email Copy Box */}
-        <div className="flex flex-col justify-between lg:col-span-7">
+        <div className="flex flex-col justify-center lg:col-span-7">
           <div>
             <motion.div
               initial={{ opacity: 0, y: 14 }}
@@ -261,33 +255,6 @@ export function HeroSection({ leetcode, github }: HeroSectionProps) {
               </div>
             </motion.div>
           </div>
-
-          {/* Compact dense telemetry strip */}
-          <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.42, delay: 0.24 }}
-            className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4"
-          >
-            {[
-              { value: '50,000+', label: 'Devices Ingested' },
-              { value: '~2,000/s', label: 'Sub-200ms p99' },
-              { value: `${leetcode.totalSolved}+`, label: 'LeetCode Solved' },
-              { value: `${github.publicRepos}`, label: 'GitHub Repos' },
-            ].map((stat) => (
-              <div
-                key={stat.label}
-                className="surface-card rounded-2xl px-3.5 py-2.5 transition hover:border-[var(--accent)]"
-              >
-                <div className="font-display text-lg font-bold text-[var(--accent)] sm:text-xl">
-                  {stat.value}
-                </div>
-                <div className="font-mono-tech mt-0.5 text-[10px] text-[var(--text-muted)]">
-                  {stat.label}
-                </div>
-              </div>
-            ))}
-          </motion.div>
         </div>
 
         {/* Right: Interactive Systems Telemetry Architecture Card */}

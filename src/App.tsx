@@ -38,7 +38,7 @@ function PortfolioShell() {
 
       <main className="relative z-20">
         {/* 1. Hero + Copy Email */}
-        <HeroSection leetcode={leetcode} github={github} />
+        <HeroSection />
 
         {/* 2. Experience */}
         <ExperienceSection />
