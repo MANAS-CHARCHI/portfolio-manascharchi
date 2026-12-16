@@ -8,7 +8,6 @@ import {
   FileText,
   Mail,
   MapPin,
-  Send,
   Server,
   Terminal,
 } from 'lucide-react';
@@ -48,7 +47,19 @@ export function HeroSection({ leetcode, github }: HeroSectionProps) {
 
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText(PROFILE.email);
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(PROFILE.email);
+      } else {
+        const el = document.createElement('textarea');
+        el.value = PROFILE.email;
+        el.setAttribute('readonly', '');
+        el.style.position = 'fixed';
+        el.style.opacity = '0';
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand('copy');
+        document.body.removeChild(el);
+      }
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -220,8 +231,8 @@ export function HeroSection({ leetcode, github }: HeroSectionProps) {
                 </div>
               </div>
 
-              <div className="flex w-full items-center gap-2 sm:w-auto">
-                <Magnetic strength={0.22} className="flex-1 sm:flex-initial">
+              <div className="flex w-full items-center sm:w-auto">
+                <Magnetic strength={0.22} className="w-full sm:w-auto">
                   <button
                     type="button"
                     onClick={handleCopyEmail}
@@ -246,21 +257,6 @@ export function HeroSection({ leetcode, github }: HeroSectionProps) {
                       </>
                     )}
                   </button>
-                </Magnetic>
-
-                <Magnetic strength={0.22}>
-                  <a
-                    href={`mailto:${PROFILE.email}`}
-                    title="Open mail client"
-                    className="font-mono-tech inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-medium text-[var(--text-secondary)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
-                    style={{
-                      borderColor: 'var(--border-hairline)',
-                      backgroundColor: 'var(--bg-elevated)',
-                    }}
-                  >
-                    <Send className="h-3.5 w-3.5" />
-                    <span>Mail</span>
-                  </a>
                 </Magnetic>
               </div>
             </motion.div>
