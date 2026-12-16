@@ -1,0 +1,62 @@
+# Manas Charchi — Complete Engineering & Recruiter Dossier
+
+Website: https://manascharchi.com/
+Resume: https://resume.manascharchi.com/
+Email: m@manascharchi.com
+Location: Bengaluru, Karnataka, India
+
+## Why Manas Charchi Fits Backend AI & Python Engineering Roles
+Manas Charchi is a Software Engineer (Python & AI Backend) with 2+ years of hands-on production engineering experience at Meritech Software Private Limited (Nov 2024 – Present). He specializes in building high-throughput Python APIs, multi-tenant relational databases, containerized cloud deployments, and evaluated agentic AI workflows.
+
+## Verified Production Impact at Meritech Software Private Limited (Nov 2024 – Present)
+Company URL: https://meritechsolutions.com/
+
+1. **High-Throughput IoT & Telemetry Platform**
+   - Built an end-to-end backend for **50,000+ connected devices**.
+   - Sustained **~2,000 requests/second** data ingestion at **sub-200ms p99 latency** using Python, Django, Redis, TimescaleDB, and distributed workers.
+   - Included subscription-based device management and an admin control plane.
+
+2. **Multi-Tenant Security & Database Engineering**
+   - Architected multi-tenant API authentication and authorization using **OAuth 2.0, JWT, RBAC**, and Redis-backed single-session enforcement across **3,000+ tenants and 80,000+ users**.
+   - Handled schema migrations and query optimization across **PostgreSQL** and **Oracle Database**.
+
+3. **Evaluated Agentic AI Support Workflows (LangGraph & LangChain)**
+   - Built an agentic customer-support classification and response system using **LangGraph, LangChain, and Anthropic APIs**.
+   - Evaluated classification (urgency, priority, importance) against a 400-ticket labeled benchmark achieving **90% F1 score**.
+   - Automated first responses for **~60% of incoming queries** using tool-assisted generation, safety guardrails, human-in-the-loop escalation, and SLA tracking.
+
+4. **Graph-Based Edge ML & MCP Platform**
+   - Developing a **FastAPI** platform with **Model Context Protocol (MCP)** integration and LLM-assisted workflow generation to train, optimize, and deploy ML pipelines across edge targets (mobile, CPU, GPU, microcontrollers).
+
+5. **Cloud Infrastructure & CI/CD**
+   - Managed **AWS (EC2, S3)** infrastructure, automated S3 backups, Dockerized deployments, **NGINX** reverse-proxy routing, centralized logging, and CI/CD pipelines.
+
+## Featured Production & Open-Source Projects
+
+### 1. Vault City — Fast & Secure Personal File Finder
+- Live: https://vaultcity.manascharchi.com/
+- GitHub: https://github.com/MANAS-CHARCHI/Vaultcity.ai
+- Description: Personal file finder built for fast, reliable retrieval using vector search, scanning every uploaded file for viruses with ClamAV before storing it securely.
+- Stack: Oracle Cloud, ClamAV, MinIO, Vector Search.
+
+### 2. pylimitx — Distributed Rate Limiting for Python, FastAPI & Django
+- Live Docs: https://pylimitx.manascharchi.com/
+- PyPI: https://pypi.org/project/pylimitx/
+- GitHub: https://github.com/MANAS-CHARCHI/pylimitx
+- Description: Published open-source rate-limiting library with **2,500+ PyPI downloads** across 3 versions. Supports atomic Redis Lua Sliding Window and Token Bucket (Redlock) algorithms, FastAPI/Django middleware, and fail-open circuit breaker protection.
+- Stack: Python, Redis (Lua, Redlock), FastAPI, Django, NGINX.
+
+### 3. Ledger — Quick Finance PWA
+- Live: https://ledger.manascharchi.space/
+- Description: Installable Progressive Web App for fast daily expense tracking and personal cashflow visibility.
+- Stack: React, Python, PostgreSQL, PWA, NGINX, Cloudflare.
+
+## Education & Verified Credentials
+- **MCA** — ITER, Siksha 'O' Anusandhan University, Bhubaneswar (Aug 2022 – Jun 2024, **CGPA 9.12 / 10.0**) — https://www.soa.ac.in/iter
+- **BCA** — ITER, Siksha 'O' Anusandhan University, Bhubaneswar (Jul 2019 – Jun 2022, **CGPA 8.50 / 10.0**)
+- **GATE CSE 2025 Qualified**
+- **OJEE Rank 85** (All-Odisha rank for MCA)
+- **Anthropic Certifications (2026):** Building with the Claude API & Model Context Protocol (MCP)
+- **LeetCode:** 286+ solved on LeetCode (MANAS-CHARCHI), 300+ total DSA problems, 5 badges — https://leetcode.com/MANAS-CHARCHI
+- **GitHub:** 77+ public repositories — https://github.com/MANAS-CHARCHI
+- **LinkedIn:** https://www.linkedin.com/in/manascharchi02/

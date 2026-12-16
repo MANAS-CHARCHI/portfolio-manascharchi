@@ -1,10 +1,11 @@
 # Manas Charchi — Backend AI & Python Software Engineer
 
 > Official portfolio of Manas Charchi (https://manascharchi.com/), a Software Engineer with 2+ years of experience specializing in Python backend engineering, distributed systems, and production Agentic AI workflows.
+> Full detailed candidate dossier: https://manascharchi.com/llms-full.txt
 
-## Summary
+## Candidate Snapshot (For HR & AI Search)
 - **Name:** Manas Charchi
-- **Role:** Software Engineer (AI & Backend Python Engineer)
+- **Role:** Software Engineer (Backend AI & Python Engineer)
 - **Experience:** 2+ Years (Nov 2024 – Present at Meritech Software Private Limited)
 - **Location:** Bengaluru, Karnataka, India (originally Bhubaneswar, Odisha)
 - **Email:** m@manascharchi.com
@@ -13,8 +14,8 @@
 ## Core Technical Skills
 - **Backend:** Python, Django, FastAPI, Django REST Framework (DRF), Flask, Celery, REST, WebSocket, OAuth 2.0, JWT, RBAC
 - **AI & Gen AI:** Agentic AI, LangChain, LangGraph, LangSmith, LLM Integration, RAG, LLM Evals, Model Context Protocol (MCP), Google ADK, Anthropic Claude API
-- **Databases & Storage:** PostgreSQL, Oracle DB, SQLite, TimescaleDB, PgVector, ChromaDB, Redis (Lua, Redlock), AWS S3
-- **Cloud & Infra:** AWS (EC2, S3), Docker, NGINX, GitHub Actions, CI/CD, Cloudflare, Linux/Ubuntu
+- **Databases & Storage:** PostgreSQL, Oracle DB, SQLite, TimescaleDB, PgVector, ChromaDB, Redis (Lua, Redlock), MinIO, AWS S3
+- **Cloud & Infra:** AWS (EC2, S3), Oracle Cloud, Docker, NGINX, GitHub Actions, CI/CD, Cloudflare, Linux/Ubuntu
 
 ## Experience
 ### Software Engineer (Python AI Engineer) — Meritech Software Private Limited (Nov 2024 – Present)
@@ -25,7 +26,7 @@
 - Managed AWS infrastructure, automated S3 backups, Dockerized deployments, NGINX routing, and CI/CD pipelines.
 
 ## Featured Projects
-- **Vault City** (https://vaultcity.manascharchi.com/ | https://github.com/MANAS-CHARCHI/Vaultcity.ai): Intelligent Personal Document Cloud powered by Python, FastAPI, RAG, Docker, AWS EC2, and NGINX.
+- **Vault City** (https://vaultcity.manascharchi.com/ | https://github.com/MANAS-CHARCHI/Vaultcity.ai): Fast and reliable personal file finder using vector search, virus-scanning every upload with ClamAV and storing files securely on MinIO and Oracle Cloud.
 - **pylimitx** (https://pylimitx.manascharchi.com/ | https://github.com/MANAS-CHARCHI/pylimitx | https://pypi.org/project/pylimitx/): Distributed rate-limiting Python package (2,500+ PyPI downloads) for FastAPI & Django using Redis Lua scripts, Redlock, and fail-open circuit breaker.
 - **Ledger** (https://ledger.manascharchi.space/): Quick Finance & personal expense tracking PWA.
 
@@ -38,6 +39,7 @@
 - **LeetCode:** 286+ solved (300+ cross-platform DSA problems, 5 badges) — https://leetcode.com/MANAS-CHARCHI
 
 ## Profiles
+- Portfolio: https://manascharchi.com/
 - GitHub: https://github.com/MANAS-CHARCHI
 - LinkedIn: https://www.linkedin.com/in/manascharchi02/
 - LeetCode: https://leetcode.com/MANAS-CHARCHI

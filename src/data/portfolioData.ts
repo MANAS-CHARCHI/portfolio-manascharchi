@@ -2,7 +2,7 @@ export interface ProjectItem {
   slug: string;
   title: string;
   subtitle: string;
-  category: 'AI & Cloud' | 'Rate Limiting' | 'Quick Finance';
+  category: 'Vector Search' | 'Rate Limiting' | 'Quick Finance';
   liveUrl: string;
   githubUrl?: string;
   summary: string;
@@ -123,22 +123,22 @@ export const PROJECTS: ProjectItem[] = [
   {
     slug: 'vaultcity',
     title: 'Vault City',
-    subtitle: 'Intelligent Personal Document Cloud',
-    category: 'AI & Cloud',
+    subtitle: 'Fast & Secure Personal File Finder',
+    category: 'Vector Search',
     liveUrl: 'https://vaultcity.manascharchi.com/',
     githubUrl: 'https://github.com/MANAS-CHARCHI/Vaultcity.ai',
     summary:
-      'AI-powered personal document cloud for semantic search, intelligent indexing, and conversational retrieval over personal files.',
+      'Personal file finder built for fast, reliable retrieval using vector search, scanning every upload for viruses with ClamAV before storing it securely.',
     backContext: [
-      'Decoupled Python backend + React workspace containerized with Docker Compose.',
-      'Semantic document indexing & RAG-powered search for instant retrieval.',
-      'Automated AWS EC2 deployment pipeline behind NGINX with CI/CD workflows.',
+      'Fast and reliable personal file search powered by vector search indexing.',
+      'Every uploaded file is scanned for viruses with ClamAV before storage.',
+      'Stored securely on MinIO object storage deployed on Oracle Cloud.',
     ],
     metrics: [
-      { label: 'Deploy', value: 'AWS + Docker' },
-      { label: 'Engine', value: 'Python + RAG' },
+      { label: 'Security', value: 'ClamAV Scan' },
+      { label: 'Storage', value: 'MinIO · Oracle' },
     ],
-    stack: ['Python', 'FastAPI', 'Docker', 'AWS EC2', 'NGINX', 'LLM'],
+    stack: ['Oracle Cloud', 'ClamAV', 'MinIO', 'Vector Search'],
     accentColor: '#22D3EE',
   },
   {

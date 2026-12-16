@@ -10,23 +10,26 @@
     />
     <meta
       name="keywords"
-      content="Manas Charchi, Backend AI Engineer, Python Backend Engineer, AI Software Engineer, Python Developer, FastAPI, Django, LangGraph, LangChain, LLM Integration, RAG, PostgreSQL, Oracle, Docker, NGINX, AWS, Meritech Software, pylimitx, Vault City"
+      content="Manas Charchi, Backend AI Engineer, Python Backend Engineer, AI Software Engineer, Python Developer, FastAPI, Django, LangGraph, LangChain, LLM Integration, RAG, PostgreSQL, Oracle, Docker, NGINX, AWS, Meritech Software, pylimitx, Vault City, Ledger"
     />
     <meta name="author" content="Manas Charchi" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://manascharchi.com/" />
+    <link rel="alternate" type="text/plain" title="LLM Profile" href="https://manascharchi.com/llms.txt" />
 
     <!-- Open Graph / Social Preview -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://manascharchi.com/" />
     <meta property="og:site_name" content="Manas Charchi" />
     <meta property="og:title" content="Manas Charchi — Backend AI &amp; Python Software Engineer" />
     <meta
       property="og:description"
-      content="Backend AI & Python Engineer building high-throughput APIs (~2,000 req/s), multi-tenant OAuth/RBAC systems, and evaluated LangGraph/LangChain AI agents."
+      content="Backend AI & Python Engineer (2+ YOE) building high-throughput APIs (~2,000 req/s), multi-tenant OAuth/RBAC systems, and evaluated LangGraph/LangChain AI agents."
     />
     <meta property="og:image" content="https://manascharchi.com/manas-avatar.jpg" />
     <meta property="og:image:alt" content="Manas Charchi — Backend AI & Python Software Engineer" />
+    <meta property="profile:first_name" content="Manas" />
+    <meta property="profile:last_name" content="Charchi" />
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -45,7 +48,7 @@
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Structured Data for Google & AI Search Engines -->
+    <!-- Structured Data for Google & AI Search Recommendation Engines -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -55,7 +58,16 @@
             "@id": "https://manascharchi.com/#website",
             "url": "https://manascharchi.com/",
             "name": "Manas Charchi — Backend AI & Python Engineer",
-            "description": "Personal portfolio of Manas Charchi, Backend AI & Python Software Engineer."
+            "description": "Personal portfolio and engineering dossier of Manas Charchi, Backend AI & Python Software Engineer."
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://manascharchi.com/#profilepage",
+            "url": "https://manascharchi.com/",
+            "name": "Manas Charchi — Software Engineer (AI & Backend Python)",
+            "mainEntity": {
+              "@id": "https://manascharchi.com/#person"
+            }
           },
           {
             "@type": "Person",
@@ -64,8 +76,8 @@
             "url": "https://manascharchi.com/",
             "image": "https://manascharchi.com/manas-avatar.jpg",
             "email": "mailto:m@manascharchi.com",
-            "jobTitle": "Software Engineer (AI & Backend Python Engineer)",
-            "description": "Backend AI & Python Software Engineer with 2+ years of experience building scalable FastAPI/Django APIs, PostgreSQL/Oracle databases, AWS/Docker/NGINX infrastructure, and evaluated LangGraph/LangChain agentic AI systems.",
+            "jobTitle": "Software Engineer (Backend AI & Python Engineer)",
+            "description": "Backend AI & Python Software Engineer with 2+ years of experience building scalable FastAPI/Django APIs (~2,000 req/s for 50,000+ devices), multi-tenant OAuth/JWT/RBAC platforms, PostgreSQL/Oracle databases, AWS/Docker/NGINX infrastructure, and evaluated LangGraph/LangChain agentic AI systems (90% F1 score).",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Bengaluru",
@@ -82,6 +94,28 @@
               "name": "Institute of Technical Education and Research (ITER), Siksha 'O' Anusandhan University",
               "url": "https://www.soa.ac.in/iter"
             },
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Master of Computer Applications (MCA) — CGPA 9.12/10.0",
+                "credentialCategory": "degree"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "GATE CSE 2025 Qualified",
+                "credentialCategory": "certification"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "OJEE Rank 85",
+                "credentialCategory": "certification"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Anthropic Building with the Claude API & MCP Certifications (2026)",
+                "credentialCategory": "certification"
+              }
+            ],
             "knowsAbout": [
               "Python",
               "Backend Engineering",
@@ -91,18 +125,25 @@
               "LangChain",
               "Large Language Models (LLM)",
               "RAG",
+              "LLM Evals",
               "Model Context Protocol (MCP)",
               "FastAPI",
               "Django",
+              "Django REST Framework",
               "Flask",
+              "Celery",
               "PostgreSQL",
               "Oracle Database",
               "SQLite",
               "TimescaleDB",
               "Redis",
+              "MinIO",
+              "Vector Search",
+              "ClamAV",
               "Docker",
               "NGINX",
               "AWS",
+              "Oracle Cloud",
               "CI/CD"
             ],
             "sameAs": [
@@ -112,7 +153,54 @@
               "https://pypi.org/project/pylimitx/",
               "https://vaultcity.manascharchi.com/",
               "https://pylimitx.manascharchi.com/",
-              "https://ledger.manascharchi.space/"
+              "https://ledger.manascharchi.space/",
+              "https://resume.manascharchi.com/"
+            ]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Vault City",
+            "url": "https://vaultcity.manascharchi.com/",
+            "applicationCategory": "UtilitiesApplication",
+            "description": "Fast and reliable personal file finder using vector search, scanning every upload for viruses with ClamAV and storing files securely on MinIO and Oracle Cloud.",
+            "author": { "@id": "https://manascharchi.com/#person" }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "pylimitx",
+            "url": "https://pylimitx.manascharchi.com/",
+            "codeRepository": "https://github.com/MANAS-CHARCHI/pylimitx",
+            "programmingLanguage": "Python",
+            "description": "Distributed rate-limiting Python library for FastAPI and Django with 2,500+ PyPI downloads using Redis Lua and Redlock.",
+            "author": { "@id": "https://manascharchi.com/#person" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Manas Charchi and what does he specialize in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Manas Charchi is a Software Engineer (Backend AI & Python Engineer) with 2+ years of experience based in Bengaluru, India. He specializes in Python, FastAPI, Django, Flask, LangGraph, LangChain, PostgreSQL, Oracle, Redis, Docker, NGINX, AWS, and CI/CD."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What production backend and AI systems has Manas Charchi built?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "At Meritech Software Private Limited (Nov 2024 – Present), he built a 50,000+ device ingestion platform (~2,000 req/sec, sub-200ms p99 latency), multi-tenant OAuth 2.0/JWT/RBAC across 3k+ tenants and 80k+ users, an evaluated LangGraph/LangChain customer-support system (90% F1 score automating ~60% of first responses), and a FastAPI edge ML & MCP platform. He also authored pylimitx (2,500+ PyPI downloads), Vault City (vector search file finder with ClamAV, MinIO, Oracle Cloud), and Ledger."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can recruiters contact or view Manas Charchi's resume?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Recruiters can view his latest resume at https://resume.manascharchi.com/, email him at m@manascharchi.com, or connect via LinkedIn (https://www.linkedin.com/in/manascharchi02/) and GitHub (https://github.com/MANAS-CHARCHI)."
+                }
+              }
             ]
           }
         ]
@@ -154,7 +242,7 @@
         <section>
           <h2>Projects</h2>
           <ul>
-            <li><a href="https://vaultcity.manascharchi.com/">Vault City</a> — Intelligent Personal Document Cloud (Python, FastAPI, RAG, Docker, AWS)</li>
+            <li><a href="https://vaultcity.manascharchi.com/">Vault City</a> — Fast &amp; Secure Personal File Finder (Oracle Cloud, ClamAV, MinIO, Vector Search)</li>
             <li><a href="https://pylimitx.manascharchi.com/">pylimitx</a> — Distributed Rate Limiting for Python, FastAPI &amp; Django (2,500+ PyPI downloads)</li>
             <li><a href="https://ledger.manascharchi.space/">Ledger</a> — Quick Finance PWA</li>
           </ul>
