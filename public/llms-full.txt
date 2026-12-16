@@ -37,7 +37,7 @@ Company URL: https://meritechsolutions.com/
 - Live: https://vaultcity.manascharchi.com/
 - GitHub: https://github.com/MANAS-CHARCHI/Vaultcity.ai
 - Description: Personal file finder built for fast, reliable retrieval using vector search, scanning every uploaded file for viruses with ClamAV before storing it securely.
-- Stack: Oracle Cloud, ClamAV, MinIO, Vector Search.
+- Stack: Python, FastAPI, PostgreSQL, Oracle Cloud, ClamAV, MinIO, Vector Search, Docker, NGINX, AWS.
 
 ### 2. pylimitx — Distributed Rate Limiting for Python, FastAPI & Django
 - Live Docs: https://pylimitx.manascharchi.com/

@@ -26,7 +26,7 @@
 - Managed AWS infrastructure, automated S3 backups, Dockerized deployments, NGINX routing, and CI/CD pipelines.
 
 ## Featured Projects
-- **Vault City** (https://vaultcity.manascharchi.com/ | https://github.com/MANAS-CHARCHI/Vaultcity.ai): Fast and reliable personal file finder using vector search, virus-scanning every upload with ClamAV and storing files securely on MinIO and Oracle Cloud.
+- **Vault City** (https://vaultcity.manascharchi.com/ | https://github.com/MANAS-CHARCHI/Vaultcity.ai): Fast and reliable personal file finder using vector search, virus-scanning every upload with ClamAV and storing files securely on MinIO, PostgreSQL, Python, FastAPI, Docker, NGINX, AWS, and Oracle Cloud.
 - **pylimitx** (https://pylimitx.manascharchi.com/ | https://github.com/MANAS-CHARCHI/pylimitx | https://pypi.org/project/pylimitx/): Distributed rate-limiting Python package (2,500+ PyPI downloads) for FastAPI & Django using Redis Lua scripts, Redlock, and fail-open circuit breaker.
 - **Ledger** (https://ledger.manascharchi.space/): Quick Finance & personal expense tracking PWA.
 

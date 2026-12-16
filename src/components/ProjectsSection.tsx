@@ -21,7 +21,7 @@ function FlipProjectCard({ project, index }: { project: ProjectItem; index: numb
         if (window.matchMedia('(pointer: fine)').matches) setFlipped(false);
       }}
       onClick={() => setFlipped((prev) => !prev)}
-      className="h-[390px] w-full cursor-pointer sm:h-[385px]"
+      className="h-[430px] w-full cursor-pointer sm:h-[420px]"
     >
       <motion.div
         animate={{ rotateY: flipped ? 180 : 0 }}
