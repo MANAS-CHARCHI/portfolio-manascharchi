@@ -22,6 +22,7 @@ const NAV_LINKS = [
   { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Telemetry', href: '#telemetry' },
+  { label: 'Life', href: '#life' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -150,7 +151,7 @@ export function Navbar() {
                 className="overflow-hidden md:hidden"
               >
                 <div
-                  className="mt-2.5 grid grid-cols-3 gap-1.5 border-t pt-2.5"
+                  className="mt-2.5 flex flex-wrap justify-center gap-1.5 border-t pt-2.5"
                   style={{ borderColor: 'var(--border-hairline)' }}
                 >
                   {NAV_LINKS.map((item) => (

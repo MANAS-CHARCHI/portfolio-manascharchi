@@ -10,6 +10,7 @@ import { ExperienceSection } from './components/ExperienceSection';
 import { CredentialsSection } from './components/CredentialsSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { TelemetrySection } from './components/TelemetrySection';
+import { LifeTimelineSection } from './components/life/LifeTimelineSection';
 import { ContactSection } from './components/ContactSection';
 
 function PortfolioShell() {
@@ -77,7 +78,10 @@ function PortfolioShell() {
           onRefresh={refresh}
         />
 
-        {/* 7. Contact */}
+        {/* 7. Interactive Life Timeline (2001–2099) */}
+        <LifeTimelineSection />
+
+        {/* 8. Contact */}
         <ContactSection />
       </main>
     </div>

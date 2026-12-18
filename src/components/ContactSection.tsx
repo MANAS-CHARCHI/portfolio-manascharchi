@@ -34,7 +34,7 @@ export function ContactSection() {
         <div className="grid items-center gap-8 md:grid-cols-12">
           <div className="md:col-span-7">
             <span className="font-mono-tech text-xs uppercase tracking-[0.2em] text-[var(--accent)]">
-              06 // Connect
+              07 // Connect
             </span>
             <h2 className="font-display mt-2 text-2xl font-bold sm:text-4xl">
               Let&apos;s build scalable AI &amp; backend systems.
